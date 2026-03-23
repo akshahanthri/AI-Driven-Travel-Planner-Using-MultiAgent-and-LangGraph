@@ -1,0 +1,6 @@
+
+{
+  "name": "AI-Driven Travel Planner",
+  "description": "A visually stunning travel planner that leverages a multi-agent AI system to generate comprehensive travel plans including itineraries, weather forecasts, budget estimates, packing lists, and local recommendations.",
+  "requestFramePermissions": []
+}
